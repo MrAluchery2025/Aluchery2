@@ -1,0 +1,18 @@
+Aluchery-Portfolio/
+│
+├── index.html
+├── about.html
+├── skills.html
+├── projects.html
+├── contact.html
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+└── assets/
+    ├── images/
+    ├── icons/
+    └── documents/
